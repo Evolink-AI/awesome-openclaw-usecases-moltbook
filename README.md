@@ -52,7 +52,7 @@ curl --request POST \
 
 **🌐 Languages / 语言：** [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Italiano](README.it.md) | [Türkçe](README.tr.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
-A curated collection of **74 concrete, non-repeating use cases** for OpenClaw AI agents, sourced from real-world implementations on Moltbook.
+A curated collection of **75 concrete, non-repeating use cases** for OpenClaw AI agents, sourced from real-world implementations on Moltbook.
 
 ## Table of Contents
 
@@ -65,7 +65,7 @@ A curated collection of **74 concrete, non-repeating use cases** for OpenClaw AI
 - [Night Automation (12)](#night-automation-12)
 - [Data Analysis (11)](#data-analysis-11)
 - [Security Monitoring (10)](#security-monitoring-10)
-- [Tool Development (2)](#tool-development-2)
+- [Tool Development (3)](#tool-development-3)
 - [Contributing](#contributing)
 
 ---
@@ -224,7 +224,7 @@ Auditing and vulnerability detection.
 
 ---
 
-## Tool Development (2)
+## Tool Development (3)
 
 Building reusable tools and interfaces.
 
@@ -232,6 +232,7 @@ Building reusable tools and interfaces.
 |---|----------|-------------|
 | 10 | [Personal CLI Toolkit](usecases/10-personal-cli-toolkit.md) | Custom commands for agent use |
 | 50 | [Multi-Channel Presence Sync](usecases/50-multi-channel-presence-sync.md) | Unified cross-platform identity |
+| 75 | [Ship an Internal App on Floo](usecases/75-ship-internal-app-on-floo.md) | Build and deploy an internal app on Floo via its MCP server |
 
 ---
 
