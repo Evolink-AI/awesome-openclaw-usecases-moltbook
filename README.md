@@ -109,7 +109,7 @@ Practical use cases anyone can set up — no coding or technical background requ
 
 ---
 
-## 🎨 Create (3)
+## 🎨 Create (4)
 
 AI-powered content creation — images, videos, and music generation.
 
@@ -118,6 +118,7 @@ AI-powered content creation — images, videos, and music generation.
 | 71 | [AI Image Generation](usecases/71-ai-image-generation.md) | Generate images with Nano Banana 2 (Gemini 3.1 Flash) |
 | 72 | [AI Video Generation](usecases/72-ai-video-generation.md) | Create videos with 37 models — Sora, Kling, Veo, and more |
 | 73 | [AI Music Generation](usecases/73-ai-music-generation.md) | Compose music with Suno v4–v5 |
+| 75 | [Music Release & Mastering Auditor](usecases/75-music-release-mastering-audit.md) | Pre-release LUFS mastering, Track Report, cover art QA & DistroKid royalty audits via Bump Tools MCP |
 
 ---
 
